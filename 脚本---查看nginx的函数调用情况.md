@@ -1,5 +1,4 @@
-`
-    <?php
+`<?php
 
     $dir = './src';
 
@@ -34,6 +33,5 @@
         file_put_contents($file, $newContent);                                                                   
     }                                                                                                            
                                                                                                                  
-    ?>  
-`
+    ?>`
 其实就是在函数的第一行打印函数名字，然后重新编译nginx

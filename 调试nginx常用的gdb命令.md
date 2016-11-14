@@ -1,5 +1,4 @@
-`
-    p var
+`    p var
     p arr@num
     p str@len
     c
@@ -11,5 +10,4 @@
     info break
     until num
     set var = value
-    finish
-`
+    finish`
